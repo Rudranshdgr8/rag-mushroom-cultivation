@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How long does it take for Pink Oyster mushrooms to colonize and begin pinning?",
+    "expected_answer": "Under optimal conditions, Pink Oysters can colonize a substrate and begin pinning in as little as 7 to 10 days."
+  },
+  {
+    "question": "What is the ideal temperature range for growing Pink Oyster mushrooms?",
+    "expected_answer": "Pink Oysters thrive best between 68°F and 85°F (20°C - 29°C) with high humidity."
+  },
+  {
+    "question": "What happens to Lion's Mane mushrooms if there is not enough fresh air exchange?",
+    "expected_answer": "A lack of fresh air will cause the characteristic 'spines' to stunt and form a coral-like mass instead."
+  },
+  {
+    "question": "What is the preferred substrate for cultivating Lion's Mane?",
+    "expected_answer": "The preferred substrate is sterilized hardwood sawdust supplemented with wheat bran."
+  },
+  {
+    "question": "How does the CO2 level affect the growth morphology of Reishi mushrooms?",
+    "expected_answer": "In high CO2, Reishi produces long, antler-like fruiting bodies. In low CO2 (abundant fresh air), it forms classic, kidney-shaped conk caps."
+  },
+  {
+    "question": "Are Reishi mushrooms typically eaten whole?",
+    "expected_answer": "No, they are notoriously woody and tough, so they are not eaten whole but dried and extracted into teas, tinctures, or powders."
+  },
+  {
+    "question": "What kind of substrate is typically used for commercial Cordyceps militaris cultivation?",
+    "expected_answer": "Commercial cultivation typically uses a vegan substrate primarily consisting of brown rice supplemented with nutritional broth."
+  },
+  {
+    "question": "What is a unique requirement to induce fruiting in Cordyceps militaris?",
+    "expected_answer": "The mycelium must be exposed to specific light spectrums (cool white or blue light) for roughly 12 hours a day to induce fruiting."
+  },
+  {
+    "question": "What is the common name for Maitake mushrooms?",
+    "expected_answer": "Maitake is also known as 'Hen of the Woods' due to its ruffled feathers appearance."
+  },
+  {
+    "question": "What is the ideal fruiting temperature for Maitake mushrooms?",
+    "expected_answer": "During fruiting, a consistent cool environment of 55°F - 65°F is necessary."
+  },
+  {
+    "question": "Which mushroom described requires a distinct browning exudate phase before fruit production?",
+    "expected_answer": "Maitake goes through a distinct 'browning' phase before it will produce fruiting bodies."
+  },
+  {
+    "question": "What is the optimal incubation timeline and temperature for Reishi?",
+    "expected_answer": "The incubation timeline is usually 4 to 6 weeks at 70°F to 80°F (21°C - 27°C)."
+  }
+]

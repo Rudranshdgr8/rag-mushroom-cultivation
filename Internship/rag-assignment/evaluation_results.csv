@@ -1,0 +1,151 @@
+Question,Expected,Generated,Cosine_Similarity,ROUGE-L,Qualitative_Score (1-5),Qualitative_Notes
+How long does it take for Pink Oyster mushrooms to colonize and begin pinning?,"Under optimal conditions, Pink Oysters can colonize a substrate and begin pinning in as little as 7 to 10 days.","Answer the question based only on the following context.
+
+Context:
+The Pink Oyster mushroom (Pleurotus djamor) is a vibrant, tropical species beloved by cultivators for its aggressive growth and striking pink coloration. Growing Pink Oysters is exceptionally fast; under optimal conditions, they can colonize a substrate and begin pinning in as little as 7 to 10 days. The ideal substrate relies on supplemented hardwood sawdust, straw, or even coffee grounds. Temperature requirements are higher than other oyster varieties, thriving best between 68°F and 85°F (20°C
+
+thriving best between 68°F and 85°F (20°C - 29°C) with high humidity. Unlike some mushrooms that require a cold shock to fruit, Pink Oysters will fruit readily at room temperature, making them ideal for summer cultivation.
+
+phase is crucial and occurs during a 4-to-6-week incubation period at around 65°F to 72°F. During fruiting, a consistent cool environment (55°F - 65°F) is necessary. Humidity must be carefully managed, as Maitake pins are very sensitive to drying out. The mushroom forms a dense cluster of spoon-shaped caps that resemble ruffled feathers, hence its common name.
+
+Question: How long does it take for Pink Oyster mushrooms to colonize and begin pinning?
+
+Answer: The optimal growth conditions for Pink Oyster mushrooms are high humidity, a consistent 65°F-72°F (20°C) temperature, and a moderate level of light exposure. These conditions are crucial for the growth of this highly sought-after mushroom species.",0.7385,0.1343,,
+What is the ideal temperature range for growing Pink Oyster mushrooms?,Pink Oysters thrive best between 68Â°F and 85Â°F (20Â°C - 29Â°C) with high humidity.,"Answer the question based only on the following context.
+
+Context:
+thriving best between 68°F and 85°F (20°C - 29°C) with high humidity. Unlike some mushrooms that require a cold shock to fruit, Pink Oysters will fruit readily at room temperature, making them ideal for summer cultivation.
+
+The Pink Oyster mushroom (Pleurotus djamor) is a vibrant, tropical species beloved by cultivators for its aggressive growth and striking pink coloration. Growing Pink Oysters is exceptionally fast; under optimal conditions, they can colonize a substrate and begin pinning in as little as 7 to 10 days. The ideal substrate relies on supplemented hardwood sawdust, straw, or even coffee grounds. Temperature requirements are higher than other oyster varieties, thriving best between 68°F and 85°F (20°C
+
+cultivated in jars or small tubs. An intriguing requirement for fruiting is light exposure; the mycelium must be exposed to specific light spectrums (often cool white or blue light) for roughly 12 hours a day to induce fruiting and develop its characteristic vibrant orange fruiting bodies. The ideal temperature range for Cordyceps militaris is between 65°F and 70°F (18°C - 21°C).
+
+Question: What is the ideal temperature range for growing Pink Oyster mushrooms?
+
+Answer: 65°F to 70°F (18°C - 21°C)",0.7982,0.1304,,
+What happens to Lion's Mane mushrooms if there is not enough fresh air exchange?,A lack of fresh air will cause the characteristic 'spines' to stunt and form a coral-like mass instead.,"Answer the question based only on the following context.
+
+Context:
+Lion's Mane (Hericium erinaceus) is a unique medicinal and culinary mushroom known for its cascading, icicle-like teeth rather than traditional gills. Cultivating Lion’s Mane requires patience as it has a slower mycelial growth rate compared to Oyster mushrooms. The preferred substrate is sterilized hardwood sawdust supplemented with wheat bran. Incubation takes typically two to three weeks at a slightly cooler temperature of 65°F to 75°F (18°C - 24°C). When fruiting, high humidity (85-95%) and
+
+conk caps. Reishi prefers hardwood substrates, particularly oak or maple sawdust. The incubation timeline is quite long, usually 4 to 6 weeks at 70°F to 80°F (21°C - 27°C). The mushrooms are notoriously woody and tough, so they are not eaten whole but rather dried and extracted into teas, tinctures, or powders.
+
+Reishi (Ganoderma lucidum), often dubbed the ""Mushroom of Immortality,"" is deeply ingrained in traditional Asian medicine. Cultivation of Reishi can yield two completely different morphological structures depending on the ambient carbon dioxide levels. Grown in environments with restricted fresh air exchange (high CO2), the fungus produces long, antler-like fruiting bodies. With abundant fresh air (low CO2), it forms classic, kidney-shaped conk caps. Reishi prefers hardwood substrates,
+
+Question: What happens to Lion's Mane mushrooms if there is not enough fresh air exchange?
+
+Answer: The mushrooms will not grow well in environments with limited fresh air exchange.",0.1952,0.0456,,
+What is the preferred substrate for cultivating Lion's Mane?,The preferred substrate is sterilized hardwood sawdust supplemented with wheat bran.,"Answer the question based only on the following context.
+
+Context:
+Lion's Mane (Hericium erinaceus) is a unique medicinal and culinary mushroom known for its cascading, icicle-like teeth rather than traditional gills. Cultivating Lion’s Mane requires patience as it has a slower mycelial growth rate compared to Oyster mushrooms. The preferred substrate is sterilized hardwood sawdust supplemented with wheat bran. Incubation takes typically two to three weeks at a slightly cooler temperature of 65°F to 75°F (18°C - 24°C). When fruiting, high humidity (85-95%) and
+
+24°C). When fruiting, high humidity (85-95%) and fresh air exchange are critical; a lack of fresh air will cause the characteristic ""spines"" to stunt and form a coral-like mass instead. Harvest occurs when the spines reach about a quarter inch in length, before they begin to yellow.
+
+Maitake (Grifola frondosa), also known as ""Hen of the Woods,"" is a highly prized edible and medicinal species. Cultivating Maitake is generally considered challenging and less forgiving than Oyster mushrooms. The primary substrate used is high-quality sterilized hardwood sawdust, heavily supplemented with bran or soy hulls. The mycelium of Maitake goes through a distinct ""browning"" phase before it will produce fruiting bodies; this exudate phase is crucial and occurs during a 4-to-6-week
+
+Question: What is the preferred substrate for cultivating Lion's Mane?
+
+Answer:
+The preferred substrate for cultivating Lion's Mane is sterilized hardwood sawdust, heavily supplemented with bran or soy hulls.",0.3423,0.0849,,
+How does the CO2 level affect the growth morphology of Reishi mushrooms?,"In high CO2, Reishi produces long, antler-like fruiting bodies. In low CO2 (abundant fresh air), it forms classic, kidney-shaped conk caps.","Answer the question based only on the following context.
+
+Context:
+Reishi (Ganoderma lucidum), often dubbed the ""Mushroom of Immortality,"" is deeply ingrained in traditional Asian medicine. Cultivation of Reishi can yield two completely different morphological structures depending on the ambient carbon dioxide levels. Grown in environments with restricted fresh air exchange (high CO2), the fungus produces long, antler-like fruiting bodies. With abundant fresh air (low CO2), it forms classic, kidney-shaped conk caps. Reishi prefers hardwood substrates,
+
+conk caps. Reishi prefers hardwood substrates, particularly oak or maple sawdust. The incubation timeline is quite long, usually 4 to 6 weeks at 70°F to 80°F (21°C - 27°C). The mushrooms are notoriously woody and tough, so they are not eaten whole but rather dried and extracted into teas, tinctures, or powders.
+
+phase is crucial and occurs during a 4-to-6-week incubation period at around 65°F to 72°F. During fruiting, a consistent cool environment (55°F - 65°F) is necessary. Humidity must be carefully managed, as Maitake pins are very sensitive to drying out. The mushroom forms a dense cluster of spoon-shaped caps that resemble ruffled feathers, hence its common name.
+
+Question: How does the CO2 level affect the growth morphology of Reishi mushrooms?
+
+Answer: The CO2 level does not affect the growth shape of Reishi mushrooms, as the mushroom requires limited fresh air oxygen to grow.",0.6033,0.1484,,
+Are Reishi mushrooms typically eaten whole?,"No, they are notoriously woody and tough, so they are not eaten whole but dried and extracted into teas, tinctures, or powders.","Answer the question based only on the following context.
+
+Context:
+Reishi (Ganoderma lucidum), often dubbed the ""Mushroom of Immortality,"" is deeply ingrained in traditional Asian medicine. Cultivation of Reishi can yield two completely different morphological structures depending on the ambient carbon dioxide levels. Grown in environments with restricted fresh air exchange (high CO2), the fungus produces long, antler-like fruiting bodies. With abundant fresh air (low CO2), it forms classic, kidney-shaped conk caps. Reishi prefers hardwood substrates,
+
+conk caps. Reishi prefers hardwood substrates, particularly oak or maple sawdust. The incubation timeline is quite long, usually 4 to 6 weeks at 70°F to 80°F (21°C - 27°C). The mushrooms are notoriously woody and tough, so they are not eaten whole but rather dried and extracted into teas, tinctures, or powders.
+
+Maitake (Grifola frondosa), also known as ""Hen of the Woods,"" is a highly prized edible and medicinal species. Cultivating Maitake is generally considered challenging and less forgiving than Oyster mushrooms. The primary substrate used is high-quality sterilized hardwood sawdust, heavily supplemented with bran or soy hulls. The mycelium of Maitake goes through a distinct ""browning"" phase before it will produce fruiting bodies; this exudate phase is crucial and occurs during a 4-to-6-week
+
+Question: Are Reishi mushrooms typically eaten whole?
+
+Answer: No, Reishi mushrooms are generally cultivated into tea, tinctures, or powders.",0.2508,0.16,,
+What kind of substrate is typically used for commercial Cordyceps militaris cultivation?,Commercial cultivation typically uses a vegan substrate primarily consisting of brown rice supplemented with nutritional broth.,"Answer the question based only on the following context.
+
+Context:
+Cordyceps militaris is an extraordinary parasitic fungus that has gained tremendous popularity for its potential energy-boosting and immunomodulating properties. In the wild, Cordyceps infects insects, but commercial cultivation is typically done on a vegan substrate, primarily consisting of brown rice supplemented with nutritional broth (often containing peptone, yeast extract, and various vitamins). Unlike most wood-loving mushrooms, Cordyceps is cultivated in jars or small tubs. An intriguing
+
+cultivated in jars or small tubs. An intriguing requirement for fruiting is light exposure; the mycelium must be exposed to specific light spectrums (often cool white or blue light) for roughly 12 hours a day to induce fruiting and develop its characteristic vibrant orange fruiting bodies. The ideal temperature range for Cordyceps militaris is between 65°F and 70°F (18°C - 21°C).
+
+Maitake (Grifola frondosa), also known as ""Hen of the Woods,"" is a highly prized edible and medicinal species. Cultivating Maitake is generally considered challenging and less forgiving than Oyster mushrooms. The primary substrate used is high-quality sterilized hardwood sawdust, heavily supplemented with bran or soy hulls. The mycelium of Maitake goes through a distinct ""browning"" phase before it will produce fruiting bodies; this exudate phase is crucial and occurs during a 4-to-6-week
+
+Question: What kind of substrate is typically used for commercial Cordyceps militaris cultivation?
+
+Answer:
+Maitake is typically cultivated in jars or small tubs.",0.3429,0.1167,,
+What is a unique requirement to induce fruiting in Cordyceps militaris?,The mycelium must be exposed to specific light spectrums (cool white or blue light) for roughly 12 hours a day to induce fruiting.,"Answer the question based only on the following context.
+
+Context:
+Cordyceps militaris is an extraordinary parasitic fungus that has gained tremendous popularity for its potential energy-boosting and immunomodulating properties. In the wild, Cordyceps infects insects, but commercial cultivation is typically done on a vegan substrate, primarily consisting of brown rice supplemented with nutritional broth (often containing peptone, yeast extract, and various vitamins). Unlike most wood-loving mushrooms, Cordyceps is cultivated in jars or small tubs. An intriguing
+
+cultivated in jars or small tubs. An intriguing requirement for fruiting is light exposure; the mycelium must be exposed to specific light spectrums (often cool white or blue light) for roughly 12 hours a day to induce fruiting and develop its characteristic vibrant orange fruiting bodies. The ideal temperature range for Cordyceps militaris is between 65°F and 70°F (18°C - 21°C).
+
+24°C). When fruiting, high humidity (85-95%) and fresh air exchange are critical; a lack of fresh air will cause the characteristic ""spines"" to stunt and form a coral-like mass instead. Harvest occurs when the spines reach about a quarter inch in length, before they begin to yellow.
+
+Question: What is a unique requirement to induce fruiting in Cordyceps militaris?
+
+Answer:",0.6218,0.2018,,
+What is the common name for Maitake mushrooms?,Maitake is also known as 'Hen of the Woods' due to its ruffled feathers appearance.,"Answer the question based only on the following context.
+
+Context:
+Maitake (Grifola frondosa), also known as ""Hen of the Woods,"" is a highly prized edible and medicinal species. Cultivating Maitake is generally considered challenging and less forgiving than Oyster mushrooms. The primary substrate used is high-quality sterilized hardwood sawdust, heavily supplemented with bran or soy hulls. The mycelium of Maitake goes through a distinct ""browning"" phase before it will produce fruiting bodies; this exudate phase is crucial and occurs during a 4-to-6-week
+
+Reishi (Ganoderma lucidum), often dubbed the ""Mushroom of Immortality,"" is deeply ingrained in traditional Asian medicine. Cultivation of Reishi can yield two completely different morphological structures depending on the ambient carbon dioxide levels. Grown in environments with restricted fresh air exchange (high CO2), the fungus produces long, antler-like fruiting bodies. With abundant fresh air (low CO2), it forms classic, kidney-shaped conk caps. Reishi prefers hardwood substrates,
+
+phase is crucial and occurs during a 4-to-6-week incubation period at around 65°F to 72°F. During fruiting, a consistent cool environment (55°F - 65°F) is necessary. Humidity must be carefully managed, as Maitake pins are very sensitive to drying out. The mushroom forms a dense cluster of spoon-shaped caps that resemble ruffled feathers, hence its common name.
+
+Question: What is the common name for Maitake mushrooms?
+
+Answer: Maitake mushrooms
+
+Based on the context, the common name for Maitake mushrooms is Maitake mushrooms.",0.416,0.0853,,
+What is the ideal fruiting temperature for Maitake mushrooms?,"During fruiting, a consistent cool environment of 55Â°F - 65Â°F is necessary.","Answer the question based only on the following context.
+
+Context:
+phase is crucial and occurs during a 4-to-6-week incubation period at around 65°F to 72°F. During fruiting, a consistent cool environment (55°F - 65°F) is necessary. Humidity must be carefully managed, as Maitake pins are very sensitive to drying out. The mushroom forms a dense cluster of spoon-shaped caps that resemble ruffled feathers, hence its common name.
+
+cultivated in jars or small tubs. An intriguing requirement for fruiting is light exposure; the mycelium must be exposed to specific light spectrums (often cool white or blue light) for roughly 12 hours a day to induce fruiting and develop its characteristic vibrant orange fruiting bodies. The ideal temperature range for Cordyceps militaris is between 65°F and 70°F (18°C - 21°C).
+
+thriving best between 68°F and 85°F (20°C - 29°C) with high humidity. Unlike some mushrooms that require a cold shock to fruit, Pink Oysters will fruit readily at room temperature, making them ideal for summer cultivation.
+
+Question: What is the ideal fruiting temperature for Maitake mushrooms?
+
+Answer: The optimal temperature for Maitake mushrooms is between 68°F and 85°F (20°C and 29°C).",0.5565,0.1096,,
+Which mushroom described requires a distinct browning exudate phase before fruit production?,Maitake goes through a distinct 'browning' phase before it will produce fruiting bodies.,"Answer the question based only on the following context.
+
+Context:
+phase is crucial and occurs during a 4-to-6-week incubation period at around 65°F to 72°F. During fruiting, a consistent cool environment (55°F - 65°F) is necessary. Humidity must be carefully managed, as Maitake pins are very sensitive to drying out. The mushroom forms a dense cluster of spoon-shaped caps that resemble ruffled feathers, hence its common name.
+
+Maitake (Grifola frondosa), also known as ""Hen of the Woods,"" is a highly prized edible and medicinal species. Cultivating Maitake is generally considered challenging and less forgiving than Oyster mushrooms. The primary substrate used is high-quality sterilized hardwood sawdust, heavily supplemented with bran or soy hulls. The mycelium of Maitake goes through a distinct ""browning"" phase before it will produce fruiting bodies; this exudate phase is crucial and occurs during a 4-to-6-week
+
+cultivated in jars or small tubs. An intriguing requirement for fruiting is light exposure; the mycelium must be exposed to specific light spectrums (often cool white or blue light) for roughly 12 hours a day to induce fruiting and develop its characteristic vibrant orange fruiting bodies. The ideal temperature range for Cordyceps militaris is between 65°F and 70°F (18°C - 21°C).
+
+Question: Which mushroom described requires a distinct browning exudate phase before fruit production?
+
+Answer: Maitake (Grifola frondosa), also known as ""Hen of the Woods,"" is a highly prized edible and medicinal species. Cultivating Maitake is generally considered challenging and less forgiving than Oyster mushrooms. The primary substrate used is high-quality sterilized hardwood sawdust, heavily supplemented with bran or soy hulls. The mycelium of Maitake goes through a distinct ""browning"" phase before it will produce fruiting bodies; this exudate phase is crucial and occurs during a 4-to-6-week
+
+[Insert relevant details about the mushroom and its cultivation process]",0.6054,0.0795,,
+What is the optimal incubation timeline and temperature for Reishi?,The incubation timeline is usually 4 to 6 weeks at 70Â°F to 80Â°F (21Â°C - 27Â°C).,"Answer the question based only on the following context.
+
+Context:
+conk caps. Reishi prefers hardwood substrates, particularly oak or maple sawdust. The incubation timeline is quite long, usually 4 to 6 weeks at 70°F to 80°F (21°C - 27°C). The mushrooms are notoriously woody and tough, so they are not eaten whole but rather dried and extracted into teas, tinctures, or powders.
+
+phase is crucial and occurs during a 4-to-6-week incubation period at around 65°F to 72°F. During fruiting, a consistent cool environment (55°F - 65°F) is necessary. Humidity must be carefully managed, as Maitake pins are very sensitive to drying out. The mushroom forms a dense cluster of spoon-shaped caps that resemble ruffled feathers, hence its common name.
+
+Reishi (Ganoderma lucidum), often dubbed the ""Mushroom of Immortality,"" is deeply ingrained in traditional Asian medicine. Cultivation of Reishi can yield two completely different morphological structures depending on the ambient carbon dioxide levels. Grown in environments with restricted fresh air exchange (high CO2), the fungus produces long, antler-like fruiting bodies. With abundant fresh air (low CO2), it forms classic, kidney-shaped conk caps. Reishi prefers hardwood substrates,
+
+Question: What is the optimal incubation timeline and temperature for Reishi?
+
+Answer: The optimal incubation timeline and temperature for Reishi are 4 to 6 weeks at 70°F to 80°F (21°C - 27°C).",0.3871,0.1514,,

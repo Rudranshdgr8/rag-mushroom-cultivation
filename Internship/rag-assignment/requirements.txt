@@ -1,0 +1,9 @@
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+transformers
+rouge-score
+pandas
+scikit-learn
+python-dotenv
